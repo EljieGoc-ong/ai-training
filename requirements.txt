@@ -1,0 +1,9 @@
+transformers>=4.37.0
+datasets>=2.16.0
+accelerate>=0.25.0
+peft>=0.7.1
+bitsandbytes>=0.43.0; platform_system != "Windows"
+sentencepiece>=0.1.99
+# Install torch/torchvision/torchaudio separately for your CUDA/cuDNN.
+
+
